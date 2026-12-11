@@ -4,7 +4,7 @@ BIT undergraduate (2nd year) at the **University of Colombo School of Computing 
 I build clean, responsive websites and I'm learning to become a software engineer.
 
 🌐 **Portfolio:** [https://abishekkdaniell.github.io](https://yourusername.github.io)  
-📫 **Contact:** [you@example.com](mailto:abishekkdaniell@gmail.com) · [LinkedIn](https://www.linkedin.com/in/your-linkedin-username)
+📫 **Contact:** [abishekkdaniell.com](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-linkedin-username)
 
 ---
 
